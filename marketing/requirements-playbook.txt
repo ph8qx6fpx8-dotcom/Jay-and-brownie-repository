@@ -1,0 +1,7 @@
+# Only needed to rebuild the playbook PDF and Word files (build_playbook.py).
+# The Instagram auto-poster uses requirements.txt instead.
+# WeasyPrint also needs the Pango library; see
+# https://doc.courtbouillon.org/weasyprint/stable/first_steps.html
+weasyprint>=62
+pypandoc-binary>=1.13
+python-docx>=1.1

@@ -1,9 +1,9 @@
 # Sophia Martin Jewelry — PR & Earned-Media Plan
 
-**Brand:** Sophia Martin Jewelry — [sophiamartinjewelry.com](https://sophiamartinjewelry.com)
-**Tagline:** *Heirlooms Redefined* · **Hero line:** *Vintage Heirlooms, Beautifully Reimagined*
-**Prepared:** 2026-10-11
-**Owner of this plan:** `[FOUNDER / PR LEAD — placeholder]`
+**Brand:** Sophia Martin Jewelry — [sophiamartinjewelry.com](https://sophiamartinjewelry.com)\
+**Tagline:** *Heirlooms Redefined* · **Hero line:** *Vintage Heirlooms, Beautifully Reimagined*\
+**Prepared:** 2026-10-11\
+**Owner of this plan:** `[FOUNDER / PR LEAD — placeholder]`\
 **Status:** Working document. Items in `[brackets]` are placeholders to confirm before use.
 
 ---
@@ -145,11 +145,11 @@ The collection spans approachable entry points to statement heirlooms — from `
 **Founder quote:**
 > "My father could look at something old and forgotten and see what it could become — he did it with Americana my whole childhood," said Sophia Lapat, founder of Sophia Martin Jewelry. "I do the same thing with jewelry. Every piece I reimagine already carries a history, and when someone wears it, they're not just buying an accessory — they're giving that history a second life, and a new story to pass on. That's what an heirloom really is."
 
-**About Sophia Martin Jewelry**
+**About Sophia Martin Jewelry**\
 Sophia Martin Jewelry — *Heirlooms Redefined* — reimagines vintage, antique, and Art Deco jewelry into wearable, one-of-a-kind fine pieces. Founded by Sophia Lapat and named for her father, Martin, whose love of reimagining Americana antiques inspired the brand, Sophia Martin Jewelry pairs heirloom-quality craftsmanship with genuine history and storytelling. Each piece is largely unique, offering a sustainable, circular approach to luxury. Learn more at [sophiamartinjewelry.com](https://sophiamartinjewelry.com).
 
-**Media contact:**
-`[Name]` · `[Title]` · `[email@sophiamartinjewelry.com]` · `[phone]`
+**Media contact:**\
+`[Name]` · `[Title]` · `[email@sophiamartinjewelry.com]` · `[phone]`\
 High-resolution images, founder headshots, and interview availability on request.
 
 `###`
@@ -213,6 +213,8 @@ High-resolution images, founder headshots, and interview availability on request
 - **Micro (10K–50K):** Vintage-fashion and antiquing niche creators with loyal communities. Gifting + occasional modest paid collaboration for a dedicated piece. `[Target: 5–8 per quarter.]`
 - **Mid (50K–250K):** Selective. Use for a hero piece or a seasonal moment; usually paid, with clear deliverables and usage rights. `[Target: 1–2 per key window.]`
 - *(Macro/celebrity: out of scope initially; revisit only if a piece earns organic buzz.)*
+
+**Budget note.** The targets above are ceilings. The Marketing & Advertising Budget (`budget.md`, line 9) allows $3,500 a year for PR and creators: about 25 insured **loans**, a press kit, and a few seeded lower-priced pieces. Lend one-of-a-kind pieces rather than gifting them, and pay only for content that can be reused in ads.
 
 ### Seeding / gifting workflow
 1. **Build a vetted list** (see tracker, Section 9): handle, tier, niche, engagement rate, audience geo/age, prior brand collabs, contact.

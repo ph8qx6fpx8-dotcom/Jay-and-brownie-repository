@@ -44,7 +44,7 @@ The brown bow logo. End frame: "Heirlooms Redefined."
 
 **CTA:** Link in bio → explore the collection · Save this for later.
 
-**Hashtags:**
+**Hashtags:**\
 `#SophiaMartinJewelry #WornBySophiaMartin #vintagejewelry #artdeco #artdecojewelry #finejewelry #heirloomjewelry #antiquejewelry #oneofakind #estatejewelry`
 
 ---
@@ -62,9 +62,9 @@ lariat drop in motion, price/story slide.
 > lariat drop that moves with you. A piece with history, reimagined to be worn
 > today.
 >
-> • 18k white gold, with diamonds
-> • Vintage Art Deco-revival design
-> • One of a kind — only one exists
+> • 18k white gold, with diamonds\
+> • Vintage Art Deco-revival design\
+> • One of a kind — only one exists\
 > • $3,500
 >
 > Swipe to see the detail up close. A lariat like this is never restocked,
@@ -75,7 +75,7 @@ lariat drop in motion, price/story slide.
 
 **CTA:** Swipe · Save · Shop via bio.
 
-**Hashtags:**
+**Hashtags:**\
 `#SophiaMartinJewelry #WornBySophiaMartin #diamondlariat #artdeco #vintagediamonds #finejewelry #statementnecklace #oneofakind #heirloomjewelry #whitegold`
 
 ---
@@ -90,9 +90,9 @@ history points. Intersperse a hero piece (e.g. the Onyx & Ruby Fringe).
 > What makes Art Deco jewelry unmistakable? 👇
 >
 > 1 — Geometry: clean lines, symmetry, and bold architectural forms born in
-> the 1920s and '30s.
+> the 1920s and '30s.\
 > 2 — Contrast: onyx against diamond, ruby against gold — drama in every
-> pairing.
+> pairing.\
 > 3 — Craftsmanship: fringe drops, lariats, and starbursts hand-set by makers
 > whose work still dazzles a century later.
 >
@@ -103,7 +103,7 @@ history points. Intersperse a hero piece (e.g. the Onyx & Ruby Fringe).
 
 **CTA:** Save · Follow for more on the pieces and their history.
 
-**Hashtags:**
+**Hashtags:**\
 `#SophiaMartinJewelry #WornBySophiaMartin #artdeco #artdecojewelry #vintagejewelry #antiquejewelry #jazzage #jewelryhistory #finejewelry #heirloomjewelry`
 
 ---
@@ -118,9 +118,9 @@ the hero piece on each slide.
 > How to style a statement heirloom for modern wear 🤎
 >
 > 1️⃣ Let it lead — a fringe pendant like the Art Deco Onyx & Ruby Fringe
-> ($1,500) against an open neckline, nothing competing.
+> ($1,500) against an open neckline, nothing competing.\
 > 2️⃣ Soften it — a lariat worn over a crisp white shirt or knit for everyday
-> elegance.
+> elegance.\
 > 3️⃣ Layer with restraint — one delicate chain beneath a statement piece; let
 > the heirloom stay the hero.
 >
@@ -131,7 +131,7 @@ the hero piece on each slide.
 
 **CTA:** Save the styling guide · Shop via bio.
 
-**Hashtags:**
+**Hashtags:**\
 `#SophiaMartinJewelry #WornBySophiaMartin #howtostyle #jewelrystyling #artdeco #vintagejewelry #statementnecklace #finejewelry #heirloomjewelry #oneofakind`
 
 ---
@@ -162,7 +162,7 @@ review or UGC photo (with permission).
 
 **CTA:** Shop via bio · Tag us to be featured.
 
-**Hashtags:**
+**Hashtags:**\
 `#SophiaMartinJewelry #WornBySophiaMartin #meettheartist #foundermade #femalefounder #vintagejewelry #artdeco #jewelrydesigner #heirloomjewelry #antiquejewelry`
 
 ---
@@ -190,7 +190,7 @@ box and the brown bow.
 
 **CTA:** Shop the collection via bio · Comment who it's for.
 
-**Hashtags:**
+**Hashtags:**\
 `#SophiaMartinJewelry #WornBySophiaMartin #heirloomgift #giftforher #jewelrygift #vintagejewelry #artdeco #finejewelry #oneofakind #meaningfulgifts`
 
 ---
@@ -216,7 +216,7 @@ clean text: "One of a kind. Never restocked." Antique, candlelit mood.
 
 **CTA:** Shop now via bio · Turn on post notifications for the next pieces.
 
-**Hashtags:**
+**Hashtags:**\
 `#SophiaMartinJewelry #WornBySophiaMartin #oneofakind #vintagejewelry #artdeco #finejewelry #heirloomjewelry #antiquejewelry #estatejewelry #lastchance`
 
 ---

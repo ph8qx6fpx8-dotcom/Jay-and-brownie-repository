@@ -1,8 +1,8 @@
 # Sophia Martin Jewelry — Organic Social Media Marketing Plan
 
-**Brand:** Sophia Martin Jewelry · [sophiamartinjewelry.com](https://sophiamartinjewelry.com)
-**Tagline:** *Heirlooms Redefined* · **Hero:** *Vintage Heirlooms, Beautifully Reimagined*
-**Plan type:** Organic (non-paid) social strategy · **Horizon:** 90 days
+**Brand:** Sophia Martin Jewelry · [sophiamartinjewelry.com](https://sophiamartinjewelry.com)\
+**Tagline:** *Heirlooms Redefined* · **Hero:** *Vintage Heirlooms, Beautifully Reimagined*\
+**Plan type:** Organic (non-paid) social strategy · **Horizon:** 90 days\
 **Prepared:** October 2026
 
 ---

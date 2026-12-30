@@ -3,8 +3,14 @@
 *Heirlooms Redefined — vintage heirlooms, beautifully reimagined.*
 
 A complete go-to-market kit for Sophia Martin Jewelry: three strategic plans
-(marketing, PR, advertising) plus a ready-to-run 7-day Instagram launch
-campaign and a script that publishes one post per day.
+(marketing, PR, advertising), a marketing and advertising budget, a
+ready-to-run 7-day Instagram launch campaign, and a script that publishes one
+post per day.
+
+**Want it all in one file?** Open the playbook:
+`Sophia-Martin-Jewelry-Marketing-Playbook.pdf` (or `.docx` for Word). The
+budget is also available on its own as
+`Sophia-Martin-Jewelry-Marketing-Budget.pdf` / `.docx`.
 
 ## Files
 
@@ -15,6 +21,15 @@ campaign and a script that publishes one post per day.
 | `marketing-plan.md` | **Organic social media strategy** — 90-day objectives & KPIs, audience personas, messaging pillars, channel strategy (Instagram, Pinterest, TikTok, email), 6 content pillars, weekly posting framework, growth tactics, 30-60-90 roadmap. |
 | `pr-plan.md` | **PR & earned media** — 6 story angles, media target list, a ready-to-send press release, pitch templates, a tiered influencer/gifting strategy (with FTC guidance), a seasonal gift-guide calendar, partnerships, and a 90-day timeline. |
 | `advertising-plan.md` | **Paid social advertising** — full-funnel strategy (Meta primary, Pinterest secondary, Google, optional TikTok), Meta campaign/ad-set architecture, 10 ad-creative concepts, three illustrative budget tiers, measurement & kill/scale rules, 90-day flight plan. |
+| `budget.md` | **Marketing & advertising budget** — $60,000 for 2027, built to grow sales from $250,000 to $500,000: 11 line items with a sales target for each, quarterly and monthly phasing, three release stages with checkpoints, a profit check, and sources. |
+
+### The playbook (everything in one document)
+
+| File | What it is |
+|---|---|
+| `Sophia-Martin-Jewelry-Marketing-Playbook.pdf` / `.docx` | All six documents above and below, combined with a cover and contents page. |
+| `Sophia-Martin-Jewelry-Marketing-Budget.pdf` / `.docx` | The budget on its own. |
+| `build_playbook.py` | Rebuilds those four files from the Markdown sources. Run it after editing any plan: `pip install -r marketing/requirements-playbook.txt`, then `python marketing/build_playbook.py`. |
 
 ### The 7-day launch campaign (ready to post)
 
@@ -186,9 +201,10 @@ It runs daily and publishes today's post from `posts.csv`. To turn it on:
 
 ## Quick start checklist
 
-- [ ] Fill in brackets in `posts.csv` (prices, product names, promo code).
+- [ ] Fill in any remaining `[BRACKETS]` in `posts.csv` and `content-calendar.md`.
 - [ ] Host 7 images and paste their public https URLs into `image_url`.
-- [ ] Make sure the launch code `[LAUNCH10]` is live in your store checkout.
+- [ ] Confirm the launch incentive (complimentary keepsake packaging, insured
+      shipping, a personal note) is ready to fulfil — there is no discount code.
 - [ ] Set the bio link to your campaign landing/product page.
 - [ ] `--dry-run` to preview, then schedule the script (or your scheduler) daily.
 - [ ] Each day: reshare to Stories with a Link sticker; reply to comments/DMs.

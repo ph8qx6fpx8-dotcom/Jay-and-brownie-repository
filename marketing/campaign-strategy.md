@@ -1,8 +1,8 @@
 # Sophia Martin Jewelry — 7-Day Instagram Launch Campaign
 
-**Website:** https://sophiamartinjewelry.com
-**Tagline:** *Heirlooms Redefined* · **Hero line:** *Vintage Heirlooms, Beautifully Reimagined*
-**Campaign window:** 7 consecutive days (one post/day), starting 2026-10-12
+**Website:** [sophiamartinjewelry.com](https://sophiamartinjewelry.com)\
+**Tagline:** *Heirlooms Redefined* · **Hero line:** *Vintage Heirlooms, Beautifully Reimagined*\
+**Campaign window:** 7 consecutive days (one post/day), starting 2026-10-12\
 **Objective:** Drive profile visits → website clicks → first purchases of
 one-of-a-kind pieces, while establishing a recognizable, heritage-driven brand
 voice from day one.
@@ -81,7 +81,7 @@ Use these exact pieces and prices wherever a product or price is shown:
 | Art Deco Revival Pearl & Multi-Gemstone Fringe Pendant | pearls, multi-gemstone; fringe | $2,000 |
 | Diamond Starburst Lariat | 18k white gold, diamonds; lariat (hero) | $3,500 |
 
-**Signature forms:** statement pendants, fringe designs, lariats.
+**Signature forms:** statement pendants, fringe designs, lariats.\
 **Materials:** 18k/white gold, diamonds, topaz, onyx, ruby, pearls,
 aquamarine/blue topaz, crystal & vintage glass.
 

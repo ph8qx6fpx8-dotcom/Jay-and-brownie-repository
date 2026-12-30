@@ -1,10 +1,10 @@
 # Paid Advertising Plan — Sophia Martin Jewelry
 
-**Brand:** Sophia Martin Jewelry — sophiamartinjewelry.com
-**Tagline:** "Heirlooms Redefined" · **Hero:** "Vintage Heirlooms, Beautifully Reimagined"
-**Positioning:** High-end, largely one-of-a-kind vintage & Art Deco-revival fine jewelry. Genuine scarcity. Considered, higher-AOV purchase.
-**Price ladder:** $300 (Art Deco Crystal & Green Glass Pendant) → $1,000 (Diamond & Blue Topaz Teardrop) → $1,500 (Onyx & Ruby Fringe) → $2,000 (18K White Gold Diamond & Topaz; Pearl & Multi-Gemstone Fringe) → $3,500 (Diamond Starburst Lariat). AOV assumed $300–$3,500+.
-**Audience:** Women ~30–60, disposable income, vintage/Art Deco/antique lovers, collectors, heirloom gifting & self-purchase.
+**Brand:** Sophia Martin Jewelry — sophiamartinjewelry.com\
+**Tagline:** "Heirlooms Redefined" · **Hero:** "Vintage Heirlooms, Beautifully Reimagined"\
+**Positioning:** High-end, largely one-of-a-kind vintage & Art Deco-revival fine jewelry. Genuine scarcity. Considered, higher-AOV purchase.\
+**Price ladder:** $300 (Art Deco Crystal & Green Glass Pendant) → $1,000 (Diamond & Blue Topaz Teardrop) → $1,500 (Onyx & Ruby Fringe) → $2,000 (18K White Gold Diamond & Topaz; Pearl & Multi-Gemstone Fringe) → $3,500 (Diamond Starburst Lariat). AOV assumed $300–$3,500+.\
+**Audience:** Women ~30–60, disposable income, vintage/Art Deco/antique lovers, collectors, heirloom gifting & self-purchase.\
 **Voice:** Elegant, warm, heritage-driven, luxury. Never discount-screamy.
 
 > **Document status:** Strategic starting plan. Every benchmark, budget split, and ROAS target below is an **illustrative estimate** flagged with ⚠️. Replace each with the brand's own observed numbers within the first 30–60 days of spend. Nothing here should be treated as a guaranteed outcome.
@@ -67,7 +67,7 @@ Fine-jewelry accounts at these budgets suffer from fragmentation. Run **few camp
 - **Advantage+ Shopping Campaign (ASC)** once pixel has signal (aim for the data threshold before relying on it). ASC blends prospecting + some retargeting and is well-suited to catalog-driven jewelry. Cap existing-customer % so it stays acquisition-weighted.
 - Collection/catalog-driven creative so individual sold-out SKUs auto-drop.
 
-**Campaign 3 — BOF Retargeting (Sales objective, manual control)**
+**Campaign 3 — BOF Retargeting (Sales objective, manual control)**\
 Segmented, descending-recency, mutually exclusive audiences (exclude lower tiers from higher ones):
   - **Checkout abandoners** (last 14–30 days) — highest ROAS; dynamic "still available / 1 left" + reassurance (authenticity, returns, secure checkout).
   - **Add-to-cart, no purchase** (14–30 days).
@@ -203,6 +203,8 @@ Pinterest is the single best *secondary* channel for this brand: pinners activel
 ## 6. Budget — Illustrative Tiers
 
 > ⚠️ **All figures illustrative starting points.** Shift money toward whatever delivers the best *blended* ROAS within 2–4 weeks. With few, high-value conversions, keep BOF funded at all tiers and resist over-fragmenting.
+
+> **Which tier?** The Marketing & Advertising Budget (`budget.md`) sets the spend for the goal of growing from $250,000 to $500,000 in annual sales: start January at Tier 1, reach Tier 2 by May, and run between Tier 2 and Tier 3 in November–December — about $3,200 a month on average including Etsy Ads. Each step up is released only when the previous stage has met its sales checkpoint.
 
 ### Tier 1 — Lean (~$1,000 / month)
 Goal: validate creative, build the retargeting pool, capture existing demand cheaply.
@@ -350,7 +352,7 @@ The brand already sells on Etsy (shop **SophiaMartinJewelry**), where buyer inte
 
 ### Etsy Offsite Ads
 - **What it is:** Etsy advertises your listings *off* Etsy (on Google, Meta, Pinterest, Bing, etc.) and you pay an **Offsite Ads fee only when a shopper clicks one of those ads and buys from your shop within the attribution window** — it is a performance fee on an attributed sale, not a managed budget you control.
-- **Fee & enrollment note (⚠️ verify current terms):** the fee is a percentage of the order (commonly cited around **12–15% depending on the shop's trailing-12-month revenue**), and higher-revenue shops are **mandatorily enrolled** and cannot opt out. Confirm the exact current percentage, revenue threshold, opt-out eligibility, and fee cap in Etsy's seller policies before modeling margins — these terms change.
+- **Fee & enrollment:** the fee is **15% of the order** for shops with under $10,000 in sales over the past 365 days, which may opt out, and **12%** once a shop has passed $10,000, after which participation is required for the life of the shop. It is **never more than $100 per order**, and it applies only when a shopper clicks an ad and orders within 30 days. On a $1,500 piece the cap works out to under 7% of the sale — on top of Etsy's usual 6.5% transaction fee and payment processing — which makes Offsite Ads the cheapest paid advertising available for higher-priced pieces. Sources: Etsy's [How Etsy's Offsite Ads Work](https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work) and [Fees & Payments Policy](https://www.etsy.com/legal/fees/). Etsy can change these terms, so confirm them in Shop Manager.
 - **Why it matters for strategy:** Offsite Ads can *overlap* the same Google/Meta/Pinterest surfaces this plan already buys on. Watch for **double-paying** — e.g. your own Meta retargeting and an Etsy Offsite Ad both chasing the same buyer. Decide deliberately which storefront (Shopify vs. Etsy) owns which audience, and account for the Offsite fee as a real cost when comparing Etsy's blended economics to direct-site ROAS.
 
 ### How Etsy ads complement Meta/Pinterest
